@@ -20,6 +20,26 @@
     display: auto !important;
 }
 
+           .mirror {
+               display: inline-block;
+               padding: 14px 32px;
+               background: #728BF7;
+               color: white;
+               text-decoration: none;
+               border-radius: 50px;
+               font-weight: 600;
+               transition: all 0.3s;
+               transform: scaleX(-1);
+               transform: scaleY(-1);
+           }
+
+           .mirror:hover {
+               background: #728BF7;
+               transform: translateY(-3px);
+               transform: scaleX(-1);
+               transform: scaleY(-1);
+           }
+
 /* note page */
            .grider {
                display: grid;
