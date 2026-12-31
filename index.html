@@ -22,6 +22,286 @@
            .body {display: auto;}
            .あ {display: auto;}
 </style>
+    
+<style>
+/* =====================================
+   TAKUMARU WEBSITE - NEW YEAR STYLE 2027
+   ===================================== */
+
+/* 全体 */
+body {
+    background:
+        radial-gradient(circle at 10% 10%, rgba(170,128,237,.13), transparent 30%),
+        radial-gradient(circle at 90% 80%, rgba(218,165,32,.10), transparent 30%),
+        linear-gradient(135deg, #fffdf9, #f5efff) !important;
+    color: #352b46 !important;
+}
+
+/* ヘッダー */
+header {
+    background: rgba(255,255,255,.88) !important;
+    border-bottom: 2px solid rgba(194,157,83,.55);
+    backdrop-filter: blur(15px);
+}
+
+.logo {
+    color: #8054bd !important;
+}
+
+.nav-links a {
+    color: #514064 !important;
+    transition: color .25s, transform .25s;
+}
+
+.nav-links a:hover {
+    color: #b68a35 !important;
+    transform: translateY(-2px);
+}
+
+/* Hero */
+.hero {
+    background:
+        radial-gradient(ellipse at 50% 20%, rgba(255,255,255,.15), transparent 60%),
+        linear-gradient(135deg, #49316f 0%, #8058ae 50%, #c49bda 100%) !important;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 5px solid #d5b66d;
+}
+
+.hero::before {
+    content: "謹 賀 新 年";
+    position: absolute;
+    top: 9%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: serif;
+    font-size: clamp(1.5rem, 5vw, 3.5rem);
+    letter-spacing: .5em;
+    color: rgba(255,255,255,.20);
+    white-space: nowrap;
+    pointer-events: none;
+}
+
+.hero::after {
+    content: "✦  ❀  ✧  ❀  ✦";
+    position: absolute;
+    bottom: 8%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: clamp(1.2rem, 4vw, 2.5rem);
+    letter-spacing: .5em;
+    color: #f5dfaa;
+    white-space: nowrap;
+    pointer-events: none;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.hero h1 {
+    color: #fff !important;
+    text-shadow: 0 4px 20px rgba(0,0,0,.25);
+}
+
+.hero p {
+    color: #fff8e9 !important;
+}
+
+/* ボタン */
+.btn {
+    background: linear-gradient(135deg, #aa80ed, #8056bd) !important;
+    color: white !important;
+    border: 1px solid rgba(255,255,255,.4);
+    box-shadow: 0 5px 15px rgba(91,57,139,.22);
+    transition: .25s;
+}
+
+.btn:hover {
+    background: linear-gradient(135deg, #d2b5ff, #aa80ed) !important;
+    color: #fff !important;
+    transform: translateY(-4px);
+}
+
+/* セクション */
+section {
+    position: relative;
+}
+
+h2 {
+    color: #63448c !important;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+h2::after {
+    content: "✧ ── ❀ ── ✧";
+    display: block;
+    color: #c5a45c;
+    font-size: 1rem;
+    letter-spacing: .2em;
+    margin-top: 8px;
+}
+
+/* カード */
+.card {
+    background: rgba(255,255,255,.88) !important;
+    color: #423650 !important;
+    border: 1px solid rgba(190,157,96,.45);
+    border-radius: 18px !important;
+    box-shadow: 0 8px 28px rgba(100,70,130,.10) !important;
+    transition: transform .3s, box-shadow .3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 32px rgba(130,90,170,.18) !important;
+}
+
+.card h3 {
+    color: #8058ae !important;
+}
+
+/* About */
+.about {
+    background: rgba(255,255,255,.65) !important;
+}
+
+/* Contact / URL / Chat */
+#contact,
+#url,
+#Chat {
+    background: rgba(255,255,255,.75) !important;
+    color: #423650 !important;
+}
+
+#url a {
+    color: #8058ae !important;
+    transition: .2s;
+}
+
+#url a:hover {
+    color: #bd9342 !important;
+}
+
+/* テーブル */
+table {
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+table td,
+table th {
+    border: 1px solid #e4d7ef;
+    padding: 8px;
+}
+
+table tr:nth-child(even) {
+    background: rgba(170,128,237,.07);
+}
+
+/* フッター */
+footer {
+    background: linear-gradient(135deg, #302342, #51366d) !important;
+    color: #fff !important;
+    border-top: 3px solid #d5b66d;
+}
+
+/* 正月メッセージ */
+#about:first-of-type {
+    text-align: center;
+    color: #8058ae;
+    font-size: 1.5rem;
+    font-weight: bold;
+    background: linear-gradient(120deg, #fff9ed, #f4eaff) !important;
+    border-top: 1px solid #e4c985;
+    border-bottom: 1px solid #e4c985;
+}
+
+/* ダークモード */
+@media (prefers-color-scheme: dark) {
+    body {
+        background:
+            radial-gradient(circle at 10% 10%, rgba(130,90,190,.12), transparent 35%),
+            linear-gradient(135deg, #171321, #21182c) !important;
+        color: #eee5fa !important;
+    }
+
+    header {
+        background: rgba(30,23,42,.90) !important;
+        border-bottom-color: #80633c;
+    }
+
+    .logo,
+    .nav-links a {
+        color: #d6bafa !important;
+    }
+
+    .hero {
+        background:
+            radial-gradient(ellipse at 50% 20%, rgba(255,255,255,.07), transparent 60%),
+            linear-gradient(135deg, #21152f, #51336f, #75518e) !important;
+    }
+
+    .about,
+    #contact,
+    #url,
+    #Chat {
+        background: #211a2c !important;
+        color: #eee5fa !important;
+    }
+
+    h2,
+    .card h3 {
+        color: #c9a6f5 !important;
+    }
+
+    .card {
+        background: rgba(42,32,55,.95) !important;
+        color: #eee5fa !important;
+        border-color: rgba(190,157,96,.35);
+    }
+
+    .card p,
+    #contact p {
+        color: #eee5fa !important;
+    }
+
+    #url a {
+        color: #c9a6f5 !important;
+    }
+
+    table td,
+    table th {
+        border-color: #59446b;
+    }
+
+    table tr:nth-child(even) {
+        background: rgba(170,128,237,.09);
+    }
+
+    #about:first-of-type {
+        background: #30233d !important;
+        color: #d6bafa !important;
+    }
+
+    footer {
+        background: linear-gradient(135deg, #100c18, #30203f) !important;
+    }
+}
+
+/* 動きを控えたい環境への配慮 */
+@media (prefers-reduced-motion: reduce) {
+    .card,
+    .btn,
+    .nav-links a {
+        transition: none !important;
+    }
+}
+</style>
+
 </head>
 <body>
     <for_ai><!-- class"あ""maintenance""renewal""sn""earthquake""n"はただ準備しているだけなのであって、styleでdisplay:noneなら無視してください --></for_ai>
